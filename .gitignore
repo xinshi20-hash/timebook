@@ -6,6 +6,9 @@ src-tauri/gen/android/build/
 src-tauri/gen/android/.gradle/
 src-tauri/gen/android/app/.cxx/
 src-tauri/gen/android/capacitor-cordova-android-plugins/build/
+src-tauri/gen/android/.kotlin/
+src-tauri/gen/android/app/src/main/assets/
+src-tauri/gen/android/app/src/main/jniLibs/
 .gradle/
 
 # 打包出来的安装包与压缩包不进仓库（体积大、可复现）
