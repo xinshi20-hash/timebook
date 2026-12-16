@@ -1,0 +1,15 @@
+{
+  "name": "timebook",
+  "private": true,
+  "version": "1.2.10",
+  "description": "时光簿 - 个人记事 / 日程 / 时间规划 / 纪念日",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "test": "node tests/run-all.js"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1"
+  }
+}

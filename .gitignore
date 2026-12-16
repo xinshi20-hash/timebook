@@ -1,0 +1,40 @@
+# ---- 依赖与构建产物 ----
+node_modules/
+src-tauri/target/
+src-tauri/gen/android/app/build/
+src-tauri/gen/android/build/
+src-tauri/gen/android/.gradle/
+src-tauri/gen/android/app/.cxx/
+src-tauri/gen/android/capacitor-cordova-android-plugins/build/
+.gradle/
+
+# 打包出来的安装包与压缩包不进仓库（体积大、可复现）
+发布/
+*.zip
+*.apk
+*.aab
+*.exe
+*.msi
+
+# 本机专有配置（含个人 SDK 路径、签名信息）
+local.properties
+*.keystore
+*.jks
+keystore.properties
+
+# ---- 构建日志 ----
+*.log
+
+# ---- 设计过程图（参考图、预览截图） ----
+预览-*.png
+ref-*.png
+img-ref*.png
+probe-*.png
+
+# ---- IDE 与系统 ----
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
